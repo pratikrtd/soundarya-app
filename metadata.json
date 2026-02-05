@@ -1,0 +1,7 @@
+{
+  "name": "Soundarya Premium Store & Academy",
+  "description": "A high-end beauty commerce and educational platform for managing products and student ledgers with a premium aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
